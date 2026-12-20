@@ -1,5 +1,5 @@
 {
- "key": "387c87d5",
+ "key": "42059e2b",
  "stars": 0,
  "contributions": 122,
  "repos": 6,
@@ -15,43 +15,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -123,8 +86,21 @@
    {
     "c": 1,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -164,7 +140,7 @@
   {
    "name": "ZenMusic",
    "url": "https://github.com/nottadammxx/ZenMusic",
-   "text": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+   "text": "ZenMusic is an independent project. It is not affiliated with, endorsed by, or connected to YouTube, Google, SoundCloud, Spotify, Discord, Last.fm, Apple or Nothing Technology in any way. Use it at your own discretion.",
    "fork": true,
    "stars": 0,
    "language": "Kotlin",
