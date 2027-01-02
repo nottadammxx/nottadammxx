@@ -1,5 +1,5 @@
 {
- "key": "c8952274",
+ "key": "d8eb2a76",
  "stars": 0,
  "contributions": 122,
  "repos": 6,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
@@ -162,7 +166,7 @@
    "url": "https://github.com/nottadammxx/ZenMusic",
    "text": "ZenMusic is an independent project. It is not affiliated with, endorsed by, or connected to YouTube, Google, SoundCloud, Spotify, Discord, Last.fm, Apple or Nothing Technology in any way. Use it at your own discretion.",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "Kotlin",
    "topics": []
   },
